@@ -1,0 +1,46 @@
+.Skill {
+    width: 80px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    text-align: justify;
+}
+
+.Skill h1{
+    font-size: 40px;
+}
+
+.Skill p{
+    font-size: 25px;
+}
+
+.img-logo{
+    width: 150px;
+    height: 150px;
+    
+}
+
+.card-skill{
+    background-color: #ddd;
+    width: 300px;
+    height: 300px;
+    
+}
+.card-skill h1{
+    font-size: 25px;
+}
+
+.card-skill p{
+    font-size: 25px;
+}
+
+.container-content-skill{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
